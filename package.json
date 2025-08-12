@@ -1,0 +1,56 @@
+{
+  "name": "claude-code-sdk-examples",
+  "version": "1.0.0",
+  "description": "Claude Code SDK TypeScript 示例项目",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "chat": "tsx src/index.ts chat",
+    "streaming": "tsx src/index.ts streaming",
+    "tools": "tsx src/index.ts tools",
+    "analysis": "tsx src/index.ts analysis",
+    "all": "tsx src/index.ts all",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src examples --ext .ts,.tsx",
+    "lint:fix": "eslint src examples --ext .ts,.tsx --fix",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "ai",
+    "sdk",
+    "typescript",
+    "examples",
+    "claude-code"
+  ],
+  "author": "Claude Code SDK Examples",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1.0.72",
+    "dotenv": "^17.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.50.0",
+    "rimraf": "^5.0.0",
+    "tsx": "^4.6.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/claude-code-sdk-examples.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/claude-code-sdk-examples/issues"
+  },
+  "homepage": "https://github.com/your-username/claude-code-sdk-examples#readme"
+}
